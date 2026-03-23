@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 Команда для сборки:
 ```shell
 make
@@ -8,3 +9,6 @@ make
 make clean
 ```
 
+=======
+# 05_03_conflict
+>>>>>>> 39a9c5e
